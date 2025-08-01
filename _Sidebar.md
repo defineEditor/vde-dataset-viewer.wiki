@@ -1,5 +1,4 @@
 [[User Stories]]
-> [[Define-XML Viewer]]
-
-> [[LLM]]
+* [[Define-XML Viewer]]
+* [[LLM]]
 
