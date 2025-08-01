@@ -4,9 +4,7 @@
 * I want to have a list of recent define.xmls to open them.
 
 # Layout
-* I want to see everything on one page?
-versus
-* I want to see logically grouped information (datasets, variables, codelists, etc.).
+* I want to see everything on one page **vs** I want to see logically grouped information (datasets, variables, codelists, etc.).
 
 # Viewing Datasets
 * I want to be able to see the list of datasets available in the study
