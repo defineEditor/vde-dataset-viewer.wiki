@@ -1,6 +1,7 @@
 # Define-XML Questions
 * Which variables represent baseline characteristics?
 * What will be impacted if I update weight calculation?
+* Select variables needed for lab abnormality analysis
 
 
 # Define-XML Review
