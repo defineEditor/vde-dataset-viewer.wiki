@@ -6,7 +6,7 @@
 # General checks/questions
 * Check descriptions for grammar and logical issues
 * Check compliance with CDISC TAUG
-* Check that my Define-XML conforms ADaMIG 1.1
+* Check that my Define-XML conforms ADaMIG X.X
 * Check for circular dependencies in variable derivations
 * Check compliance with FDA SDTCG (PMDA/EMA/NMPA/FDA BIMO guide)
 
@@ -59,4 +59,4 @@
 ***
 
 * What are SAP parts supporting this ARM output?
-* Write a program in SAS/R/Python supporting this ARM output.
+* Write a program in XXX language supporting this ARM output.
