@@ -17,7 +17,7 @@
 * Which dataset can support primary efficacy analysis? (SAP required as context)
 * Which study-specific validation checks should I add? (Can be dataset/variable level question)
 * Are there any study-specific conventions?
-* We need to make change XXX, identify all datasets and variables which need to be updated.
+* Identify all datasets and variables which need to be updated to implement change XXX.
 * Suggest improvements to the define.xml metadata definitions
 * List all SDTM datasets used/not used in my ADaM derivations
 
