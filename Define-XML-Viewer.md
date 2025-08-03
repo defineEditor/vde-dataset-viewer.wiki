@@ -11,5 +11,6 @@
 * I want to see information about a dataset
 * I want to see all variables related to the current dataset, including VLM
 * I want to see all variables for all dataset and filter them.
+* I want to see codelist values without need to go to codelists
 
 
