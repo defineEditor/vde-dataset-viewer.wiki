@@ -5,13 +5,13 @@
 
 # General checks/questions
 * Check descriptions for grammar and logical issues
-* Check against XXX TAUG.
+* Check compliance with CDISC TAUG
 * Check that my Define-XML conforms ADaMIG 1.1
 * Check for circular dependencies in variable derivations
 * Check compliance with FDA SDTCG (PMDA/EMA/NMPA/FDA BIMO guide)
-* Check compliance with CDISC TAUG
 
 ***
+
 * Build a dependency tree of the datasets in define.xml
 * Are there any variables missing, which are required by the standard (probably a CORE check and should be excluded)?
 * Which dataset can support primary efficacy analysis? (SAP required as context)
