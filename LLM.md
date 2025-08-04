@@ -9,6 +9,7 @@
 * Check that my Define-XML conforms ADaMIG X.X
 * Check for circular dependencies in variable derivations
 * Check compliance with FDA SDTCG (PMDA/EMA/NMPA/FDA BIMO guide)
+* Check that all Define-XML business rules are satisfied
 
 ***
 
@@ -38,6 +39,7 @@
 * Check if there are variables which should have codelists associated with them
 * Check if VLM should be added for any variables
 * Check variable names are following a consistent naming conventions
+* Check all OIDs to make sure all references are present and no unused variables
 
 ***
 
@@ -60,3 +62,7 @@
 
 * What are SAP parts supporting this ARM output?
 * Write a program in XXX language supporting this ARM output.
+
+## Generative Features to Consider
+* Generate text for a DRG based on findings in the Define-XML
+* Generate basic statistics describing how much of the Define-XML is based on standards
