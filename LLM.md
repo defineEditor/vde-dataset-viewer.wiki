@@ -66,3 +66,8 @@
 ## Generative Features to Consider
 * Generate text for a DRG based on findings in the Define-XML
 * Generate basic statistics describing how much of the Define-XML is based on standards
+
+## Very Basic Questions
+* Counts, such as how many datasets are in the Define-XML or how many variables have associated value lists
+* Listing of define elements, such as datasets, variables, or value-level metadata
+
